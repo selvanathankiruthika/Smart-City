@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 The Smart City project is designed to demonstrate the integration of electronics, automation, and renewable energy in urban infrastructure.
-
+ 
 ## 2. Problem Statement
 Traditional traffic management and energy systems can be improved through automation and sustainable energy solutions.
 
