@@ -1,51 +1,38 @@
 # Smart City Using Arduino
 
 ## Project Overview
-Smart City is an electronics and automation-based project developed to demonstrate how technology, renewable energy, and smart systems can improve urban infrastructure.
-
-This project uses Arduino Uno, ultrasonic sensors, traffic lights, and solar energy to demonstrate smart traffic management and sustainable energy utilization.
+Smart City is an electronics-based project developed to demonstrate how technology and automation can be used to improve urban infrastructure.
+This project uses an Arduino Uno and ultrasonic sensors to demonstrate an intelligent traffic light management system.
 
 ## Objectives
-- To develop a basic smart city model.
+- To understand smart city concepts.
 - To demonstrate automated traffic management.
-- To explore the applications of Arduino and ultrasonic sensors.
-- To promote the use of solar energy.
-- To understand smart automation systems.
+- To explore Arduino-based automation.
+- To understand the applications of ultrasonic sensors.
 
 ## Components Used
 - Arduino Uno
 - Ultrasonic Sensors
 - Traffic Light LEDs
-- Solar Panel
 - Connecting Wires
 - Breadboard
-- Other supporting electronic components
+- Other supporting components used in the working model.
 
 ## Working Principle
-The Arduino Uno acts as the main controller of the system. Ultrasonic sensors detect nearby objects or vehicles and provide input to the Arduino. Based on the sensor readings, the traffic light system demonstrates automated traffic control.
+The project demonstrates a traffic light system integrated with ultrasonic sensors.
+The ultrasonic sensors detect nearby objects or vehicles. Based on the sensor inputs, the system demonstrates traffic signal control through the Arduino Uno.
 
-Solar energy is also incorporated into the model to demonstrate the use of renewable energy in smart city infrastructure.
+## Project Demonstration
+[Watch Smart City Working Model Video](smart-city-demo.mp4)
 
 ## Technologies Used
 - Arduino Uno
 - Embedded Systems
 - Ultrasonic Sensors
-- Solar Energy
 - Electronics and Automation
 
-## Project Demonstration
-The working model demonstration video is available in this repository.
-
-**Video:** `smart-city-demo.mp4`
-
-## Applications
-- Smart traffic management
-- Renewable energy utilization
-- Intelligent urban infrastructure
-- Automation-based city development
+## Team
+This project was developed collaboratively with classmates.
 
 ## Conclusion
-This project provides practical knowledge of Arduino, sensors, automation, and renewable energy. It demonstrates how these technologies can contribute to building a smarter and more sustainable city.
-
-## Team
-Developed collaboratively with classmates.
+This project helped us understand the practical applications of Arduino, sensors, and automation in developing smart city solutions.
