@@ -25,6 +25,9 @@ The ultrasonic sensors detect nearby objects or vehicles. Based on the sensor in
 ## Project Demonstration
 [Watch Smart City Working Model Video](smart-city-demo.mp4)
 
+## Project Model
+![Smart City Model](smart-city-model.jpg)
+
 ## Technologies Used
 - Arduino Uno
 - Embedded Systems
